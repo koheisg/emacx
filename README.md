@@ -1,6 +1,6 @@
 # Emacx
 
-A macOS menu bar app that fills in missing Emacs-style keybindings and opens the Spotlight clipboard history with ⌘⇧V.
+A macOS menu bar app that fills in missing Emacs-style keybindings.
 
 ## Features
 
@@ -14,12 +14,6 @@ macOS text fields already support many Emacs-style bindings out of the box (C-a,
 | C-u | Delete from the cursor to the beginning of the line | ⌘⇧← then ⌫ |
 
 These are not remapped while a terminal is frontmost (Terminal, iTerm2, WezTerm, kitty, Alacritty, Ghostty, Warp, Hyper), so the shell's own C-w / C-u keep working.
-
-### Clipboard history
-
-Press ⌘⇧V to open Spotlight's clipboard history (macOS 26 or later). Emacx sends your Spotlight shortcut as configured in System Settings (⌘Space by default) and then ⌘4.
-
-Turn on clipboard history in System Settings > Spotlight first. Emacx itself no longer records the clipboard.
 
 ## Requirements
 
@@ -63,7 +57,7 @@ Other make targets:
 ## Known issues
 
 - When controlling another Mac via Screen Sharing or similar apps, Emacx on the controlling Mac still remaps C-w / C-u. As a result, C-w / C-u do not behave as the shell expects even when a terminal is frontmost on the remote Mac.
-- For C-w, C-u, and ⌘⇧V, Emacx swallows only the key-down event; the key-up event is passed through.
+- For C-w and C-u, Emacx swallows only the key-down event; the key-up event is passed through.
 
 ## License
 
